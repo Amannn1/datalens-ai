@@ -1,0 +1,27 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+docker.env
+backend/.env
+
+# Local data and generated files
+backend/storage/
+backend/*.db*
+backend/*.sqlite*
+backend/.venv/
+backend/venv/
+frontend/.venv/
+frontend/venv/
+frontend/.next/
+frontend/node_modules/
+frontend/.test-dist/
+backend/__pycache__/
+frontend/__pycache__/
+**/__pycache__/
+.pytest_cache/
+backend/.pytest_cache/
+frontend/.pytest_cache/
+.vscode/
+backend/.coverage
+backend/htmlcov/
